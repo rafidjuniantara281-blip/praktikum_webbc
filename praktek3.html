@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image & Table</title>
+    <style>
+        /* Background untuk seluruh halaman */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Bagian atas dengan warna */
+        header {
+            background-color: #4CAF50; /* Warna hijau */
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        h3 {
+            margin: 0;
+        }
+
+        /* Styling untuk tabel */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table caption {
+            font-size: 1.5em;
+            margin: 10px 0;
+            color: #333;
+        }
+
+        table th, table td {
+            padding: 15px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        table th {
+            background-color: #4CAF50; /* Hijau untuk header tabel */
+            color: white;
+        }
+
+        table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        table tr:hover {
+            background-color: #ddd;
+        }
+
+        /* Gambar dalam tabel */
+        table img {
+            width: 145px;
+            height: 150px;
+            border-radius: 5px;
+            transition: transform 0.3s ease;
+        }
+
+        table img:hover {
+            transform: scale(1.05); /* Efek zoom pada gambar */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h3>Daftar Barang</h3>
+    </header>
+
+    <table>
+        <caption>Tabel Harga Produk</caption>
+        <tr>
+            <th>Kode Produk</th>
+            <th>Nama Produk</th>
+            <th>Harga</th>
+            <th>Gambar</th>
+        </tr>
+        <tr>
+            <td>P001</td>
+            <td>ES/Hangat kopi santan</td>
+            <td>25.000</td>
+            <td><img src="kopi_santan.jpg" alt="Kopi Santan"></td>
+        </tr>
+        <tr>
+            <td>P002</td>
+            <td>ES/Hangat Kopi Cengkeh</td>
+            <td>18.000</td>
+            <td><img src="Kopceng_latte.jpg" alt="Kopi Cengkeh"></td>
+        </tr>
+        <tr>
+            <td>P003</td>
+            <td>Coffee Late</td>
+            <td>30.000</td>
+            <td><img src="Coffeelatte.jpg" alt="Coffee Late"></td>
+        </tr>
+    </table>
+</body>
+</html>
